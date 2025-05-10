@@ -1,5 +1,3 @@
-### Disjoint-Sets
-
 * A group of sets are <b>disjoint</b> if they <b>have no elements in common</b>. The <b>disjoint-set data-structure</b> is used to <b>store such sets</b>. The member-sets are typically <b>represented with trees</b>, and the collection of all the sets are typically <b>represented with arrays of a predefined size</b>, or even <b>dictionaries</b> in some cases.
 
 * In this data-structure, each member-set has a <b>root element</b>. Additionally, there are two operations that this data-structure supports: <b>find & union</b>. 
