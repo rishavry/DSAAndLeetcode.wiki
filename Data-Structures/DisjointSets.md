@@ -1,0 +1,17 @@
+### Disjoint-Sets
+
+* A group of sets are <b>disjoint</b> if they <b>have no elements in common</b>. The <b>disjoint-set data-structure</b> is used to <b>store such sets</b>. The member-sets are typically <b>represented with trees</b>, and the collection of all the sets are typically <b>represented with arrays of a predefined size</b>, or even <b>dictionaries</b> in some cases.
+
+* In this data-structure, each member-set has a <b>root element</b>. Additionally, there are two operations that this data-structure supports: <b>find & union</b>. 
+
+* The find operation gets the <b>root-element of a member-set of an element</b>. The union operation <b>merges the member-sets of two elements</b> based on a variety of factors- their respective <b>root-elements, ranks, & sizes</b>.
+
+* When representing a set with a <b>tree</b>, the <b>root element</b> is the <b>root of the tree</b>. The <b>size</b> of the set corresponds to the number of elements in the tree, and the <b>rank</b> of the set is defined as the <b>height of the tree</b> (i.e., the number of levels it has). Since the set is structured as a tree, a <b>hierarchical relationship</b> is present—<b>every element except the root has a parent</b>, and many elements may have <b>one or more children</b>.
+
+* When using a tree to represent a set, <b>arrays</b> can efficiently capture three important pieces of information about the group of disjoint sets: the <b>parent of each element</b>, the <b>rank</b> of each set (assuming the element is the <b>root</b>), and the <b>size</b> of each set (again, assuming the element is the <b>root</b>). <b>Dictionaries work well</b> where keys are elements(that <b>may or may not necessarily translate well to indices of an array</b>) and values are their respective <b>parents/ranks/sizes</b>.
+
+* There are two types of disjoint-set unions: <b>union by rank</b> and <b>union by size</b>. In <b>union by rank</b>, the <b>root of the set with the lower rank</b> becomes a <b>child</b> of the <b>root of the set with the higher rank</b>. If the two sets have <b>different ranks</b>, the rank of the resulting tree remains unchanged. However, if the sets have the <b>same rank</b>, it doesn't matter which root becomes the parent. In this case, the rank of the new root increases by 1 (i.e., <b>new rank = original rank + 1</b>). This behavior is intuitive when visualized as a tree structure.
+
+* In <b>union by size</b>, the <b>root of the smaller set</b> (i.e., the one with fewer elements) becomes a <b>child</b> of the <b>root of the larger set</b>. The <b>size of the new set</b> becomes the <b>sum of the sizes of the two original sets</b>. This makes logical sense, given that the sets are disjoint and their union simply <b>combines all elements from both</b>.
+
+* This data structure can be used to <b>detect cycles in an undirected graph</b>. For example, given all the <b>nodes</b> and <b>edges</b> of an undirected graph, you can process each edge one by one. For an edge connecting nodes <b>0</b> and <b>1</b>, you perform a <b>union operation</b> between the set containing 0 and the set containing 1. If you encounter an edge where both nodes are already in the <b>same set</b> (i.e., have the same root), a <b>cycle exists</b> in the graph.
