@@ -62,4 +62,4 @@
 
 ### Tries
 
-* <b>Tries</b>, also known as <b>prefix trees</b> are trees used for storing a <b>dynamic set of strings</b>, and is <b>especially efficient</b> for strings where there is a <b>lot of overlap in prefixes</b>.
+* <b>Tries</b>, also known as <b>prefix trees</b>, are trees used for storing a <b>dynamic set of strings</b>, and is <b>especially efficient</b> for strings where there is a <b>lot of overlap in prefixes</b>.
