@@ -1,6 +1,6 @@
-* A <b>string-related algorithm</b> is a one that deals with <b>answering questions related to strings</b>.
+* A <b>string algorithm</b> is a one that deals with <b>answering questions concerning strings</b>.
 
-* There are <b>4 significant</b> string-related algorithms: <b>Robin-Karp, Huffman coding, Boyer-Moore, & Knuth–Morris–Pratt</b>.
+* There are <b>4 significant</b> string algorithms: <b>Robin-Karp, Huffman coding, Boyer-Moore, & Knuth–Morris–Pratt</b>.
 
 ### Robin-Karp
 
